@@ -1,0 +1,11 @@
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+sqlalchemy>=2.0.0
+pydantic>=2.5.0
+httpx>=0.26.0
+cryptography>=42.0.0
+python-alipay-sdk>=3.3.0
+loguru>=0.7.0
+pypinyin>=0.50.0
+python-multipart>=0.0.6
+wechatpy[cryptography]>=1.8.46
